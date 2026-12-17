@@ -56,3 +56,6 @@ keys/
 
 # Release bundles (uploaded to Play, not kept in git)
 /release/
+
+# Signing keys and release details (kept on the SSD only)
+/signing/
